@@ -1,0 +1,10 @@
+{
+    "compilerOptions":{
+    "target":"esnext",
+    "module":"nodenext",
+    "moduleResolution":"nodenext",
+    "types":["node","@playwright/test"],
+    "strict": true,
+    "noEmit": true,
+}
+}
