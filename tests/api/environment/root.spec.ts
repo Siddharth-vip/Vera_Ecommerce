@@ -18,3 +18,4 @@ test('ENV-001 - Verify E-Commerce API root endpoint', async ({ request }) => {
   console.log('Root API Response:', responseBody);
 
 });
+    
